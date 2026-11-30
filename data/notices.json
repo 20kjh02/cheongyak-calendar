@@ -12,7 +12,8 @@
   "start": "2026-11-30",
   "end": "2026-12-11",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "2015122300021109": {
   "id": "2015122300021109",
@@ -27,7 +28,8 @@
   "start": "2026-11-30",
   "end": "2026-12-04",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "2015122300021119": {
   "id": "2015122300021119",
@@ -42,7 +44,8 @@
   "start": "2026-11-30",
   "end": "2026-12-02",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "0000061209": {
   "id": "0000061209",
@@ -57,7 +60,8 @@
   "start": null,
   "end": "2026-12-03",
   "notified_start": false,
-  "notified_new": true
+  "notified_new": true,
+  "notified_end": false
  },
  "0000061210": {
   "id": "0000061210",
@@ -72,7 +76,8 @@
   "start": null,
   "end": "2026-11-26",
   "notified_start": false,
-  "notified_new": true
+  "notified_new": true,
+  "notified_end": false
  },
  "0000061212": {
   "id": "0000061212",
@@ -87,7 +92,8 @@
   "start": null,
   "end": "2026-11-26",
   "notified_start": false,
-  "notified_new": true
+  "notified_new": true,
+  "notified_end": false
  },
  "2015122300021058": {
   "id": "2015122300021058",
@@ -102,7 +108,8 @@
   "start": "2026-12-08",
   "end": "2026-12-08",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "2015122300021068": {
   "id": "2015122300021068",
@@ -117,7 +124,8 @@
   "start": "2026-11-23",
   "end": "2026-11-25",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "2015122300021050": {
   "id": "2015122300021050",
@@ -132,7 +140,8 @@
   "start": "2026-11-23",
   "end": "2026-11-25",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "2015122300020973": {
   "id": "2015122300020973",
@@ -147,7 +156,8 @@
   "start": "2026-11-25",
   "end": "2026-12-18",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "2015122300021121": {
   "id": "2015122300021121",
@@ -162,7 +172,8 @@
   "start": "2026-12-02",
   "end": "2026-12-02",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "2015122300021117": {
   "id": "2015122300021117",
@@ -177,7 +188,8 @@
   "start": "2026-12-01",
   "end": "2026-12-03",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "2015122300021099": {
   "id": "2015122300021099",
@@ -192,7 +204,8 @@
   "start": "2026-12-01",
   "end": "2026-12-10",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "2015122300021052": {
   "id": "2015122300021052",
@@ -207,7 +220,8 @@
   "start": "2026-11-23",
   "end": "2026-12-11",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "2015122300021005": {
   "id": "2015122300021005",
@@ -222,7 +236,8 @@
   "start": "2026-11-23",
   "end": "2026-11-23",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "SH-313610": {
   "id": "SH-313610",
@@ -237,7 +252,8 @@
   "start": "2026-11-30",
   "end": "2027-03-25",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "SH-313227": {
   "id": "SH-313227",
@@ -252,7 +268,8 @@
   "start": "2026-11-24",
   "end": "2026-12-07",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "SH-313225": {
   "id": "SH-313225",
@@ -267,7 +284,8 @@
   "start": "2026-11-24",
   "end": "2026-11-24",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "SH-313424": {
   "id": "SH-313424",
@@ -282,7 +300,8 @@
   "start": "2026-11-25",
   "end": "2026-12-04",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "SH-313268": {
   "id": "SH-313268",
@@ -297,7 +316,8 @@
   "start": "2026-11-23",
   "end": "2026-11-23",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6725": {
   "id": "YS-6725",
@@ -312,7 +332,8 @@
   "start": "2026-11-16",
   "end": "2026-11-16",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6726": {
   "id": "YS-6726",
@@ -327,7 +348,8 @@
   "start": "2026-11-16",
   "end": "2026-11-16",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6727": {
   "id": "YS-6727",
@@ -342,7 +364,8 @@
   "start": "2026-11-18",
   "end": "2026-11-19",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6728": {
   "id": "YS-6728",
@@ -357,7 +380,8 @@
   "start": "2026-11-16",
   "end": "2026-11-17",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6729": {
   "id": "YS-6729",
@@ -372,7 +396,8 @@
   "start": "2026-11-16",
   "end": "2026-11-16",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6730": {
   "id": "YS-6730",
@@ -387,7 +412,8 @@
   "start": "2026-11-16",
   "end": "2026-11-16",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6731": {
   "id": "YS-6731",
@@ -402,7 +428,8 @@
   "start": "2026-11-16",
   "end": "2026-11-17",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6732": {
   "id": "YS-6732",
@@ -417,7 +444,8 @@
   "start": "2026-11-16",
   "end": "2026-11-18",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6796": {
   "id": "YS-6796",
@@ -432,7 +460,8 @@
   "start": "2026-11-23",
   "end": "2026-11-24",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6797": {
   "id": "YS-6797",
@@ -447,7 +476,8 @@
   "start": "2026-11-20",
   "end": "2026-11-23",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6798": {
   "id": "YS-6798",
@@ -462,7 +492,8 @@
   "start": "2026-11-23",
   "end": "2026-11-25",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6799": {
   "id": "YS-6799",
@@ -477,7 +508,8 @@
   "start": "2026-11-23",
   "end": "2026-11-23",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6800": {
   "id": "YS-6800",
@@ -492,7 +524,8 @@
   "start": "2026-11-23",
   "end": "2026-11-23",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6801": {
   "id": "YS-6801",
@@ -507,7 +540,8 @@
   "start": "2026-11-23",
   "end": "2026-11-24",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6802": {
   "id": "YS-6802",
@@ -522,7 +556,8 @@
   "start": "2026-11-23",
   "end": "2026-11-23",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6803": {
   "id": "YS-6803",
@@ -537,7 +572,8 @@
   "start": "2026-11-25",
   "end": "2026-11-25",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6804": {
   "id": "YS-6804",
@@ -552,7 +588,8 @@
   "start": "2026-11-23",
   "end": "2026-11-23",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6805": {
   "id": "YS-6805",
@@ -567,7 +604,8 @@
   "start": "2026-11-23",
   "end": "2026-11-23",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6806": {
   "id": "YS-6806",
@@ -582,7 +620,8 @@
   "start": "2026-11-23",
   "end": "2026-11-23",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "2015122300021131": {
   "id": "2015122300021131",
@@ -597,7 +636,8 @@
   "start": "2026-11-30",
   "end": "2026-12-11",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "2015122300021124": {
   "id": "2015122300021124",
@@ -612,7 +652,8 @@
   "start": "2026-12-02",
   "end": "2026-12-14",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "2015122300021130": {
   "id": "2015122300021130",
@@ -627,7 +668,8 @@
   "start": "2026-12-03",
   "end": "2026-12-14",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6833": {
   "id": "YS-6833",
@@ -642,7 +684,8 @@
   "start": "2026-12-05",
   "end": "2026-12-07",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "2015122300021055": {
   "id": "2015122300021055",
@@ -657,7 +700,8 @@
   "start": "2026-12-08",
   "end": "2026-12-09",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "2015122300021054": {
   "id": "2015122300021054",
@@ -672,7 +716,8 @@
   "start": "2026-12-08",
   "end": "2026-12-09",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "SH-313843": {
   "id": "SH-313843",
@@ -687,7 +732,8 @@
   "start": null,
   "end": null,
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "2015122300021149": {
   "id": "2015122300021149",
@@ -702,7 +748,8 @@
   "start": "2026-11-30",
   "end": "2026-12-02",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "2015122300021146": {
   "id": "2015122300021146",
@@ -717,7 +764,8 @@
   "start": "2026-12-03",
   "end": "2026-12-14",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6881": {
   "id": "YS-6881",
@@ -732,7 +780,8 @@
   "start": "2026-11-30",
   "end": "2026-11-30",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": true
  },
  "YS-6882": {
   "id": "YS-6882",
@@ -747,7 +796,8 @@
   "start": "2026-11-30",
   "end": "2026-11-30",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": true
  },
  "YS-6883": {
   "id": "YS-6883",
@@ -762,7 +812,8 @@
   "start": "2026-11-27",
   "end": "2026-11-30",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": true
  },
  "YS-6884": {
   "id": "YS-6884",
@@ -777,7 +828,8 @@
   "start": "2026-11-30",
   "end": "2026-11-30",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": true
  },
  "YS-6885": {
   "id": "YS-6885",
@@ -792,7 +844,8 @@
   "start": "2026-11-30",
   "end": "2026-12-02",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6886": {
   "id": "YS-6886",
@@ -807,7 +860,8 @@
   "start": "2026-12-08",
   "end": "2026-12-10",
   "notified_start": false,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6887": {
   "id": "YS-6887",
@@ -822,7 +876,8 @@
   "start": "2026-12-01",
   "end": "2026-12-01",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": false
  },
  "YS-6889": {
   "id": "YS-6889",
@@ -837,6 +892,7 @@
   "start": "2026-11-30",
   "end": "2026-11-30",
   "notified_start": true,
-  "notified_new": false
+  "notified_new": false,
+  "notified_end": true
  }
 }
