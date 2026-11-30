@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""LH 임대 공고 수집 -> 캘린더 페이지 생성 -> 접수 시작 1일 전 이메일 알림.
+"""[v2] LH·SH·청년안심주택 임대 공고 수집 -> 캘린더 페이지 생성 -> 알림.
+
+v2 변경: 접수 마감 임박(오늘/내일 마감) 재알림 추가, 버전 표기 추가
+v1 기능: 접수 시작 하루 전 알림, 신규 공고(일정 미확인) 알림
 
 실행 옵션
   --debug      API 응답 원문을 data/debug/ 에 저장 (필드명 확인용)
@@ -19,6 +22,7 @@ from urllib.parse import unquote
 
 import requests
 
+VERSION = "v2"
 KST = timezone(timedelta(hours=9))
 ROOT = Path(__file__).parent
 DATA_FILE = ROOT / "data" / "notices.json"
@@ -232,39 +236,56 @@ def is_match(r):
     return any(k in text for k in KEYWORDS)
 
 
-def notice_rows_md(recs):
+def notice_rows_md(recs, tags=None):
     out = []
     for r in recs:
         period = f"{r['start']} ~ {r['end'] or '?'}" if r["start"] else f"공고일 {r['posted'] or '?'} (접수일 확인 필요)"
-        out.append(f"- **[{r.get('org', 'LH')}·{r['region']}] {r['name']}**  \n  {r['type']} · {period} · [공고 원문]({r['url']})")
+        tag = f"**{tags[r['id']]}** · " if tags and r["id"] in tags else ""
+        out.append(f"- **[{r.get('org', 'LH')}·{r['region']}] {r['name']}**  \n  {tag}{r['type']} · {period} · [공고 원문]({r['url']})")
     return "\n".join(out)
 
 
-def notice_rows_html(recs):
+def notice_rows_html(recs, tags=None):
     out = []
     for r in recs:
         period = f"{r['start']} ~ {r['end'] or '?'}" if r["start"] else f"공고일 {r['posted'] or '?'} (접수일 확인 필요)"
         out.append(
             f"<li style='margin-bottom:10px'><b>[{escape(r.get('org', 'LH'))}·{escape(r['region'])}] {escape(r['name'])}</b><br>"
+            f"{('<b>' + escape(tags[r['id']]) + '</b> · ') if tags and r['id'] in tags else ''}"
             f"{escape(r['type'])} · {period}<br><a href='{escape(r['url'])}'>공고 원문 보기</a></li>"
         )
     return "<ul style='padding-left:18px'>" + "".join(out) + "</ul>"
 
 
 def alert(store, today):
-    tomorrow = today + timedelta(days=1)
+    t0, t1 = today.isoformat(), (today + timedelta(days=1)).isoformat()
     due = [r for r in store.values()
-           if r["start"] and today.isoformat() <= r["start"] <= tomorrow.isoformat()
+           if r["start"] and t0 <= r["start"] <= t1
            and not r["notified_start"] and is_match(r)]
+    due_ids = {r["id"] for r in due}
+    # 마감 임박: 이미 접수가 시작됐고(시작 알림과 겹치지 않게) 오늘/내일 마감인 공고. 공고당 1회.
+    closing = [r for r in store.values()
+               if r.get("start") and r.get("end") and r["start"] <= t0
+               and t0 <= r["end"] <= t1
+               and not r.get("notified_end") and is_match(r) and r["id"] not in due_ids]
+    due_tags = {r["id"]: ("오늘 시작" if r["start"] == t0 else "내일 시작") for r in due}
+    closing_tags = {r["id"]: ("오늘 마감" if r["end"] == t0 else "내일 마감") for r in closing}
     unknown = [r for r in store.values()
                if not r["start"] and not r["notified_new"] and is_match(r)]
-    if not due and not unknown:
+    if not due and not closing and not unknown:
         print("보낼 알림 없음")
         return
     body, md = "", ""
     if due:
-        body += f"<h3>내일 접수 시작 ({len(due)}건)</h3>" + notice_rows_html(due)
-        md += f"### 내일 접수 시작 ({len(due)}건)\n{notice_rows_md(due)}\n\n"
+        body += f"<h3>접수 시작 임박 ({len(due)}건)</h3>" + notice_rows_html(due, due_tags)
+        md += f"### 접수 시작 임박 ({len(due)}건)\n{notice_rows_md(due, due_tags)}\n\n"
+    if closing:
+        body += (f"<h3>접수 마감 임박 ({len(closing)}건)</h3>"
+                 "<p style='color:#666'>접수 중인 공고의 마감이 가깝습니다. 아직 신청하지 않았다면 확인하세요.</p>"
+                 + notice_rows_html(closing, closing_tags))
+        md += (f"### 접수 마감 임박 ({len(closing)}건)\n"
+               "접수 중인 공고의 마감이 가깝습니다. 아직 신청하지 않았다면 확인하세요.\n"
+               f"{notice_rows_md(closing, closing_tags)}\n\n")
     if unknown:
         body += (f"<h3>신규 공고 - 접수일 확인 필요 ({len(unknown)}건)</h3>"
                  "<p style='color:#666'>접수 시작일을 자동으로 읽지 못한 공고입니다. 원문에서 일정을 확인하세요.</p>"
@@ -274,13 +295,22 @@ def alert(store, today):
                f"{notice_rows_md(unknown)}\n\n")
     body += f"<p><a href='{CAL_URL}'>청약 캘린더 열기</a></p>"
     md += f"[청약 캘린더 열기]({CAL_URL})"
-    subject = "[청약알림] " + (f"내일 접수 시작 {len(due)}건" if due else f"신규 공고 {len(unknown)}건")
+    parts = []
+    if due:
+        parts.append(f"접수 시작 임박 {len(due)}건")
+    if closing:
+        parts.append(f"마감 임박 {len(closing)}건")
+    if unknown:
+        parts.append(f"신규 공고 {len(unknown)}건")
+    subject = "[청약알림] " + " · ".join(parts)
     how = notify(subject, body, md)
     for r in due:
         r["notified_start"] = True
+    for r in closing:
+        r["notified_end"] = True
     for r in unknown:
         r["notified_new"] = True
-    print(f"{how} 알림 완료: 접수 임박 {len(due)}건, 일정 미확인 {len(unknown)}건")
+    print(f"{how} 알림 완료: 접수 시작 {len(due)}건, 마감 임박 {len(closing)}건, 일정 미확인 {len(unknown)}건")
 
 
 # ---------- 캘린더 페이지 ----------
@@ -288,7 +318,7 @@ def render(store, now):
     records = sorted(store.values(), key=lambda r: r["start"] or r["posted"] or "")
     public = [{k: r[k] for k in ("id", "org", "name", "region", "type", "status",
                                  "posted", "start", "end", "url")} | {"match": is_match(r)} for r in records]
-    meta = {"updated": now.strftime("%Y-%m-%d %H:%M"), "keywords": KEYWORDS}
+    meta = {"updated": now.strftime("%Y-%m-%d %H:%M"), "keywords": KEYWORDS, "version": VERSION}
     html = TEMPLATE.read_text(encoding="utf-8")
     dump = lambda o: json.dumps(o, ensure_ascii=False).replace("</", "<\\/")
     html = html.replace("/*DATA*/[]", dump(public)).replace("/*META*/{}", dump(meta))
@@ -324,6 +354,7 @@ def debug_report(key, store):
 def main():
     now = datetime.now(KST)
     today = now.date()
+    print(f"fetch_notices {VERSION}")
 
     test_error = None
     if TEST_MAIL:
@@ -341,6 +372,7 @@ def main():
         sys.exit("LH_API_KEY 시크릿이 없습니다.")
 
     store = json.loads(DATA_FILE.read_text(encoding="utf-8")) if DATA_FILE.exists() else {}
+    prev_end = {k: v.get("notified_end", False) for k, v in store.items()}  # 수집기가 기록을 새로 만들어도 유지
     rows = fetch_list(key)
     print(f"목록 {len(rows)}건 수집")
     build_records(key, rows, store)
@@ -358,6 +390,9 @@ def main():
         print(f"청년안심주택 {pages}건 확인, {n}건 반영")
     except Exception as e:  # 청년안심주택이 실패해도 나머지는 계속 처리
         print(f"청년안심주택 수집 실패 (나머지는 계속 진행): {type(e).__name__}: {e}")
+
+    for k, r in store.items():
+        r["notified_end"] = r.get("notified_end", prev_end.get(k, False))
 
     if DEBUG:
         try:
