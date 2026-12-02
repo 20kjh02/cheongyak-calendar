@@ -301,7 +301,7 @@
   "end": "2026-12-04",
   "notified_start": true,
   "notified_new": false,
-  "notified_end": false
+  "notified_end": true
  },
  "SH-313268": {
   "id": "SH-313268",
@@ -331,54 +331,6 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6727&menuNo=400008",
   "start": "2026-11-18",
   "end": "2026-11-19",
-  "notified_start": false,
-  "notified_new": false,
-  "notified_end": false
- },
- "YS-6728": {
-  "id": "YS-6728",
-  "org": "청년안심주택",
-  "name": "[민간임대] 숭곡초교역(예정) 성북펠릭스 추가모집공고",
-  "region": "서울",
-  "type": "민간임대 추가모집 (성북구)",
-  "status": "게시",
-  "posted": "2026-11-12",
-  "close": null,
-  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6728&menuNo=400008",
-  "start": "2026-11-16",
-  "end": "2026-11-17",
-  "notified_start": false,
-  "notified_new": false,
-  "notified_end": false
- },
- "YS-6731": {
-  "id": "YS-6731",
-  "org": "청년안심주택",
-  "name": "[민간임대] 상봉역 상봉생활 추가모집공고",
-  "region": "서울",
-  "type": "민간임대 추가모집 (중랑구)",
-  "status": "게시",
-  "posted": "2026-11-12",
-  "close": null,
-  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6731&menuNo=400008",
-  "start": "2026-11-16",
-  "end": "2026-11-17",
-  "notified_start": false,
-  "notified_new": false,
-  "notified_end": false
- },
- "YS-6732": {
-  "id": "YS-6732",
-  "org": "청년안심주택",
-  "name": "[민간임대] 공덕역 e·seo(이서) 추가모집공고",
-  "region": "서울",
-  "type": "민간임대 추가모집 (마포구)",
-  "status": "게시",
-  "posted": "2026-11-12",
-  "close": null,
-  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6732&menuNo=400008",
-  "start": "2026-11-16",
-  "end": "2026-11-18",
   "notified_start": false,
   "notified_new": false,
   "notified_end": false
@@ -603,7 +555,7 @@
   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021130&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
   "start": "2026-12-03",
   "end": "2026-12-14",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -699,7 +651,7 @@
   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021146&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
   "start": "2026-12-03",
   "end": "2026-12-14",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
