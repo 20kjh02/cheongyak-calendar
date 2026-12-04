@@ -990,5 +990,21 @@
   "notified_start": false,
   "notified_new": false,
   "notified_end": false
+ },
+ "2015122300021161": {
+  "id": "2015122300021161",
+  "org": "LH",
+  "name": "하남풍산3단지 국민임대 예비입주자 모집",
+  "region": "경기",
+  "type": "국민임대",
+  "status": "공고중",
+  "posted": "2026-12-04",
+  "close": "2026-12-16",
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+  "start": "2026-12-15",
+  "end": "2027-01-05",
+  "notified_start": false,
+  "notified_new": false,
+  "notified_end": false
  }
 }
