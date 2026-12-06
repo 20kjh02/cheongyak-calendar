@@ -557,7 +557,7 @@
   "end": "2026-12-07",
   "notified_start": true,
   "notified_new": false,
-  "notified_end": false
+  "notified_end": true
  },
  "2015122300021055": {
   "id": "2015122300021055",
@@ -843,7 +843,7 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6920&menuNo=400008",
   "start": "2026-12-07",
   "end": "2026-12-07",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -859,7 +859,7 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6921&menuNo=400008",
   "start": "2026-12-07",
   "end": "2026-12-09",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -875,7 +875,7 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6922&menuNo=400008",
   "start": "2026-12-07",
   "end": "2026-12-08",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -907,7 +907,7 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6924&menuNo=400008",
   "start": "2026-12-07",
   "end": "2026-12-08",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -923,7 +923,7 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6925&menuNo=400008",
   "start": "2026-12-07",
   "end": "2026-12-07",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -939,7 +939,7 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6926&menuNo=400008",
   "start": "2026-12-07",
   "end": "2026-12-07",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -955,7 +955,7 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6927&menuNo=400008",
   "start": "2026-12-07",
   "end": "2026-12-09",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -973,7 +973,7 @@
   "end": "2026-12-07",
   "notified_start": true,
   "notified_new": false,
-  "notified_end": false
+  "notified_end": true
  },
  "YS-6929": {
   "id": "YS-6929",
@@ -987,7 +987,7 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6929&menuNo=400008",
   "start": "2026-12-07",
   "end": "2026-12-09",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
