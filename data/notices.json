@@ -107,7 +107,7 @@
   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021058&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=40&mi=1026",
   "start": "2026-12-08",
   "end": "2026-12-08",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -731,7 +731,7 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6886&menuNo=400008",
   "start": "2026-12-08",
   "end": "2026-12-10",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -845,7 +845,7 @@
   "end": "2026-12-07",
   "notified_start": true,
   "notified_new": false,
-  "notified_end": false
+  "notified_end": true
  },
  "YS-6921": {
   "id": "YS-6921",
@@ -877,7 +877,7 @@
   "end": "2026-12-08",
   "notified_start": true,
   "notified_new": false,
-  "notified_end": false
+  "notified_end": true
  },
  "YS-6923": {
   "id": "YS-6923",
@@ -909,7 +909,7 @@
   "end": "2026-12-08",
   "notified_start": true,
   "notified_new": false,
-  "notified_end": false
+  "notified_end": true
  },
  "YS-6925": {
   "id": "YS-6925",
@@ -925,7 +925,7 @@
   "end": "2026-12-07",
   "notified_start": true,
   "notified_new": false,
-  "notified_end": false
+  "notified_end": true
  },
  "YS-6926": {
   "id": "YS-6926",
@@ -941,7 +941,7 @@
   "end": "2026-12-07",
   "notified_start": true,
   "notified_new": false,
-  "notified_end": false
+  "notified_end": true
  },
  "YS-6927": {
   "id": "YS-6927",
@@ -1003,6 +1003,22 @@
   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
   "start": "2026-12-15",
   "end": "2027-01-05",
+  "notified_start": false,
+  "notified_new": false,
+  "notified_end": false
+ },
+ "2015122300021172": {
+  "id": "2015122300021172",
+  "org": "LH",
+  "name": "20261207_부천시 행복주택 예비입주자 모집공고",
+  "region": "경기",
+  "type": "행복주택",
+  "status": "공고중",
+  "posted": "2026-12-07",
+  "close": "2026-12-23",
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+  "start": "2026-12-21",
+  "end": "2027-01-13",
   "notified_start": false,
   "notified_new": false,
   "notified_end": false
