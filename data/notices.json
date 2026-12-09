@@ -205,7 +205,7 @@
   "end": "2026-12-10",
   "notified_start": true,
   "notified_new": false,
-  "notified_end": false
+  "notified_end": true
  },
  "2015122300021052": {
   "id": "2015122300021052",
@@ -255,22 +255,6 @@
   "notified_new": false,
   "notified_end": false
  },
- "SH-313225": {
-  "id": "SH-313225",
-  "org": "SH",
-  "name": "2026년 하반기 금천구 신혼부부(수요자맞춤형)주택 잔여세대 입주자 모집 공고",
-  "region": "서울",
-  "type": "수요자맞춤형",
-  "status": "모집중",
-  "posted": "2026-11-19",
-  "close": null,
-  "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313225",
-  "start": "2026-11-24",
-  "end": "2026-11-24",
-  "notified_start": true,
-  "notified_new": false,
-  "notified_end": false
- },
  "SH-313424": {
   "id": "SH-313424",
   "org": "SH",
@@ -287,22 +271,6 @@
   "notified_new": false,
   "notified_end": true
  },
- "YS-6796": {
-  "id": "YS-6796",
-  "org": "청년안심주택",
-  "name": "[민간임대] 장한평역 유니트125(UNIT125) 추가모집공고",
-  "region": "서울",
-  "type": "민간임대 추가모집 (동대문구)",
-  "status": "게시",
-  "posted": "2026-11-19",
-  "close": null,
-  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6796&menuNo=400008",
-  "start": "2026-11-23",
-  "end": "2026-11-24",
-  "notified_start": true,
-  "notified_new": false,
-  "notified_end": false
- },
  "YS-6798": {
   "id": "YS-6798",
   "org": "청년안심주택",
@@ -315,22 +283,6 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6798&menuNo=400008",
   "start": "2026-11-23",
   "end": "2026-11-25",
-  "notified_start": true,
-  "notified_new": false,
-  "notified_end": false
- },
- "YS-6801": {
-  "id": "YS-6801",
-  "org": "청년안심주택",
-  "name": "[민간임대] 개봉역 세이지움 개봉 추가모집공고",
-  "region": "서울",
-  "type": "민간임대 추가모집 (구로구)",
-  "status": "게시",
-  "posted": "2026-11-19",
-  "close": null,
-  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6801&menuNo=400008",
-  "start": "2026-11-23",
-  "end": "2026-11-24",
   "notified_start": true,
   "notified_new": false,
   "notified_end": false
@@ -589,7 +541,7 @@
   "end": "2026-12-10",
   "notified_start": true,
   "notified_new": false,
-  "notified_end": false
+  "notified_end": true
  },
  "YS-6887": {
   "id": "YS-6887",
@@ -749,7 +701,7 @@
   "end": "2026-12-10",
   "notified_start": true,
   "notified_new": false,
-  "notified_end": false
+  "notified_end": true
  },
  "YS-6924": {
   "id": "YS-6924",
