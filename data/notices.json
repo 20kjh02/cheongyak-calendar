@@ -253,7 +253,7 @@
   "end": "2026-12-14",
   "notified_start": true,
   "notified_new": false,
-  "notified_end": false
+  "notified_end": true
  },
  "YS-6833": {
   "id": "YS-6833",
@@ -333,7 +333,7 @@
   "end": "2026-12-14",
   "notified_start": true,
   "notified_new": false,
-  "notified_end": false
+  "notified_end": true
  },
  "YS-6881": {
   "id": "YS-6881",
@@ -475,7 +475,7 @@
   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021145&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
   "start": "2026-12-14",
   "end": "2026-12-24",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -507,7 +507,7 @@
   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314150",
   "start": "2026-12-14",
   "end": "2026-12-14",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -525,7 +525,7 @@
   "end": "2026-12-14",
   "notified_start": true,
   "notified_new": false,
-  "notified_end": false
+  "notified_end": true
  },
  "YS-6920": {
   "id": "YS-6920",
@@ -795,7 +795,7 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6932&menuNo=400008",
   "start": "2026-12-14",
   "end": "2026-12-16",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -811,7 +811,7 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6933&menuNo=400008",
   "start": "2026-12-14",
   "end": "2026-12-16",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -827,7 +827,7 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6934&menuNo=400008",
   "start": "2026-12-14",
   "end": "2026-12-15",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -843,7 +843,7 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6935&menuNo=400008",
   "start": "2026-12-14",
   "end": "2026-12-15",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
