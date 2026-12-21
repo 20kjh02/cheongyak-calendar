@@ -15,22 +15,6 @@
   "notified_new": false,
   "notified_end": true
  },
- "2015122300021109": {
-  "id": "2015122300021109",
-  "org": "LH",
-  "name": "2026년 서울특별시 영구임대주택 예비입주자 모집",
-  "region": "서울",
-  "type": "영구임대",
-  "status": "공고중",
-  "posted": "2026-11-19",
-  "close": "2026-12-04",
-  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021109&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-  "start": "2026-11-30",
-  "end": "2026-12-04",
-  "notified_start": false,
-  "notified_new": false,
-  "notified_end": false
- },
  "2015122300021058": {
   "id": "2015122300021058",
   "org": "LH",
@@ -126,22 +110,6 @@
   "notified_start": false,
   "notified_new": false,
   "notified_end": false
- },
- "SH-313424": {
-  "id": "SH-313424",
-  "org": "SH",
-  "name": "2026년 마포구 신혼부부,청년(수요자맞춤형)주택 잔여세대 입주자 모집 공고",
-  "region": "서울",
-  "type": "수요자맞춤형",
-  "status": "모집중",
-  "posted": "2026-11-18",
-  "close": null,
-  "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313424",
-  "start": "2026-11-25",
-  "end": "2026-12-04",
-  "notified_start": true,
-  "notified_new": false,
-  "notified_end": true
  },
  "2015122300021131": {
   "id": "2015122300021131",
@@ -507,7 +475,7 @@
   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
   "start": "2026-12-21",
   "end": "2027-01-13",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -555,7 +523,7 @@
   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
   "start": "2026-12-21",
   "end": "2027-01-13",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -667,7 +635,7 @@
   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314821",
   "start": "2026-12-21",
   "end": "2027-01-04",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -699,7 +667,7 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6936&menuNo=400008",
   "start": "2026-12-21",
   "end": "2026-12-21",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -717,7 +685,7 @@
   "end": "2026-12-21",
   "notified_start": true,
   "notified_new": false,
-  "notified_end": false
+  "notified_end": true
  },
  "YS-6938": {
   "id": "YS-6938",
@@ -733,7 +701,7 @@
   "end": "2026-12-21",
   "notified_start": true,
   "notified_new": false,
-  "notified_end": false
+  "notified_end": true
  },
  "YS-6939": {
   "id": "YS-6939",
@@ -747,7 +715,7 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6939&menuNo=400008",
   "start": "2026-12-21",
   "end": "2026-12-21",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -763,7 +731,7 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6940&menuNo=400008",
   "start": "2026-12-21",
   "end": "2026-12-21",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -779,7 +747,7 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6941&menuNo=400008",
   "start": "2026-12-21",
   "end": "2026-12-23",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -795,7 +763,7 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6942&menuNo=400008",
   "start": "2026-12-21",
   "end": "2026-12-22",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -811,7 +779,7 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6943&menuNo=400008",
   "start": "2026-12-21",
   "end": "2026-12-21",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -827,7 +795,7 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6944&menuNo=400008",
   "start": "2026-12-21",
   "end": "2026-12-22",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  },
@@ -843,7 +811,7 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6945&menuNo=400008",
   "start": "2026-12-21",
   "end": "2026-12-21",
-  "notified_start": false,
+  "notified_start": true,
   "notified_new": false,
   "notified_end": false
  }
