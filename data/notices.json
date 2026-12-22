@@ -95,22 +95,6 @@
   "notified_new": false,
   "notified_end": false
  },
- "SH-313227": {
-  "id": "SH-313227",
-  "org": "SH",
-  "name": "2026년 하반기 금천구 홀몸어르신(수요자맞춤형)주택 잔여세대 입주자 모집 공고",
-  "region": "서울",
-  "type": "수요자맞춤형",
-  "status": "모집중",
-  "posted": "2026-11-19",
-  "close": null,
-  "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313227",
-  "start": "2026-11-24",
-  "end": "2026-12-07",
-  "notified_start": false,
-  "notified_new": false,
-  "notified_end": false
- },
  "2015122300021131": {
   "id": "2015122300021131",
   "org": "LH",
@@ -155,22 +139,6 @@
   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021130&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
   "start": "2026-12-03",
   "end": "2026-12-14",
-  "notified_start": true,
-  "notified_new": false,
-  "notified_end": true
- },
- "YS-6833": {
-  "id": "YS-6833",
-  "org": "청년안심주택",
-  "name": "[민간임대] 돌곶이역 화랑어반트리움 최초모집공고",
-  "region": "서울",
-  "type": "민간임대 최초모집 (성북구)",
-  "status": "게시",
-  "posted": "2026-11-24",
-  "close": null,
-  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6833&menuNo=400008",
-  "start": "2026-12-05",
-  "end": "2026-12-07",
   "notified_start": true,
   "notified_new": false,
   "notified_end": true
@@ -287,22 +255,6 @@
   "notified_new": false,
   "notified_end": true
  },
- "YS-6920": {
-  "id": "YS-6920",
-  "org": "청년안심주택",
-  "name": "[민간임대] 신대방삼거리역 골드타워 추가모집공고",
-  "region": "서울",
-  "type": "민간임대 추가모집 (동작구)",
-  "status": "게시",
-  "posted": "2026-12-03",
-  "close": null,
-  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6920&menuNo=400008",
-  "start": "2026-12-07",
-  "end": "2026-12-07",
-  "notified_start": true,
-  "notified_new": false,
-  "notified_end": true
- },
  "YS-6921": {
   "id": "YS-6921",
   "org": "청년안심주택",
@@ -367,38 +319,6 @@
   "notified_new": false,
   "notified_end": true
  },
- "YS-6925": {
-  "id": "YS-6925",
-  "org": "청년안심주택",
-  "name": "[민간임대] 양재역 도곡 더써밋타워 추가모집공고",
-  "region": "서울",
-  "type": "민간임대 추가모집 (강남구)",
-  "status": "게시",
-  "posted": "2026-12-03",
-  "close": null,
-  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6925&menuNo=400008",
-  "start": "2026-12-07",
-  "end": "2026-12-07",
-  "notified_start": true,
-  "notified_new": false,
-  "notified_end": true
- },
- "YS-6926": {
-  "id": "YS-6926",
-  "org": "청년안심주택",
-  "name": "[민간임대] 종암경찰서역(예정) 라온프라이빗 종암 추가모집공고",
-  "region": "서울",
-  "type": "민간임대 추가모집 (성북구)",
-  "status": "게시",
-  "posted": "2026-12-03",
-  "close": null,
-  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6926&menuNo=400008",
-  "start": "2026-12-07",
-  "end": "2026-12-07",
-  "notified_start": true,
-  "notified_new": false,
-  "notified_end": true
- },
  "YS-6927": {
   "id": "YS-6927",
   "org": "청년안심주택",
@@ -411,22 +331,6 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6927&menuNo=400008",
   "start": "2026-12-07",
   "end": "2026-12-09",
-  "notified_start": true,
-  "notified_new": false,
-  "notified_end": true
- },
- "YS-6928": {
-  "id": "YS-6928",
-  "org": "청년안심주택",
-  "name": "[민간임대] 왕십리역 라봄성동 추가모집공고",
-  "region": "서울",
-  "type": "민간임대 추가모집 (성동구)",
-  "status": "게시",
-  "posted": "2026-12-03",
-  "close": null,
-  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6928&menuNo=400008",
-  "start": "2026-12-04",
-  "end": "2026-12-07",
   "notified_start": true,
   "notified_new": false,
   "notified_end": true
@@ -517,7 +421,7 @@
   "name": "[정정공고]20261207_부천시 행복주택 예비입주자 모집공고",
   "region": "경기",
   "type": "행복주택",
-  "status": "공고중",
+  "status": "접수중",
   "posted": "2026-12-10",
   "close": "2026-12-23",
   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
@@ -749,7 +653,7 @@
   "end": "2026-12-23",
   "notified_start": true,
   "notified_new": false,
-  "notified_end": false
+  "notified_end": true
  },
  "YS-6942": {
   "id": "YS-6942",
@@ -765,7 +669,7 @@
   "end": "2026-12-22",
   "notified_start": true,
   "notified_new": false,
-  "notified_end": false
+  "notified_end": true
  },
  "YS-6943": {
   "id": "YS-6943",
@@ -797,7 +701,7 @@
   "end": "2026-12-22",
   "notified_start": true,
   "notified_new": false,
-  "notified_end": false
+  "notified_end": true
  },
  "YS-6945": {
   "id": "YS-6945",
@@ -812,6 +716,38 @@
   "start": "2026-12-21",
   "end": "2026-12-21",
   "notified_start": true,
+  "notified_new": false,
+  "notified_end": false
+ },
+ "SH-315160": {
+  "id": "SH-315160",
+  "org": "SH",
+  "name": "제9차 장기전세주택2(미리내집) 입주자 모집 공고(2026. 12. 21.)",
+  "region": "서울",
+  "type": "장기전세주택",
+  "status": "모집중",
+  "posted": "2026-12-21",
+  "close": null,
+  "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315160",
+  "start": "2027-01-04",
+  "end": "2027-01-06",
+  "notified_start": false,
+  "notified_new": false,
+  "notified_end": false
+ },
+ "SH-315155": {
+  "id": "SH-315155",
+  "org": "SH",
+  "name": "제52차 장기전세주택 입주자 모집공고(2026.12.21. 공고)",
+  "region": "서울",
+  "type": "장기전세주택",
+  "status": "모집중",
+  "posted": "2026-12-21",
+  "close": null,
+  "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315155",
+  "start": "2027-01-14",
+  "end": "2027-01-19",
+  "notified_start": false,
   "notified_new": false,
   "notified_end": false
  }
