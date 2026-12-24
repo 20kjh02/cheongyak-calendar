@@ -127,38 +127,6 @@
   "notified_new": false,
   "notified_end": true
  },
- "2015122300021055": {
-  "id": "2015122300021055",
-  "org": "LH",
-  "name": "옹진백령 영구임대(마을정비형) 예비입주자 모집 공고",
-  "region": "인천",
-  "type": "영구임대",
-  "status": "공고중",
-  "posted": "2026-11-25",
-  "close": "2026-12-09",
-  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021055&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-  "start": "2026-12-08",
-  "end": "2026-12-09",
-  "notified_start": false,
-  "notified_new": false,
-  "notified_end": false
- },
- "2015122300021054": {
-  "id": "2015122300021054",
-  "org": "LH",
-  "name": "옹진백령 영구임대(공공실버) 예비입주자 모집 공고",
-  "region": "인천",
-  "type": "영구임대",
-  "status": "공고중",
-  "posted": "2026-11-25",
-  "close": "2026-12-09",
-  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021054&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-  "start": "2026-12-08",
-  "end": "2026-12-09",
-  "notified_start": false,
-  "notified_new": false,
-  "notified_end": false
- },
  "2015122300021146": {
   "id": "2015122300021146",
   "org": "LH",
@@ -239,22 +207,6 @@
   "notified_new": false,
   "notified_end": true
  },
- "YS-6921": {
-  "id": "YS-6921",
-  "org": "청년안심주택",
-  "name": "[민간임대] 고려대역 리스트안암 추가모집공고",
-  "region": "서울",
-  "type": "민간임대 추가모집 (동대문구)",
-  "status": "게시",
-  "posted": "2026-12-03",
-  "close": null,
-  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6921&menuNo=400008",
-  "start": "2026-12-07",
-  "end": "2026-12-09",
-  "notified_start": true,
-  "notified_new": false,
-  "notified_end": true
- },
  "YS-6923": {
   "id": "YS-6923",
   "org": "청년안심주택",
@@ -267,38 +219,6 @@
   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6923&menuNo=400008",
   "start": "2026-12-05",
   "end": "2026-12-10",
-  "notified_start": true,
-  "notified_new": false,
-  "notified_end": true
- },
- "YS-6927": {
-  "id": "YS-6927",
-  "org": "청년안심주택",
-  "name": "[민간임대] 공덕역 e·seo(이서) 추가모집공고",
-  "region": "서울",
-  "type": "민간임대 추가모집 (마포구)",
-  "status": "게시",
-  "posted": "2026-12-03",
-  "close": null,
-  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6927&menuNo=400008",
-  "start": "2026-12-07",
-  "end": "2026-12-09",
-  "notified_start": true,
-  "notified_new": false,
-  "notified_end": true
- },
- "YS-6929": {
-  "id": "YS-6929",
-  "org": "청년안심주택",
-  "name": "[민간임대] 미아사거리역 미아 헤리츠타워 추가모집공고",
-  "region": "서울",
-  "type": "민간임대 추가모집 (성북구)",
-  "status": "게시",
-  "posted": "2026-12-03",
-  "close": null,
-  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6929&menuNo=400008",
-  "start": "2026-12-07",
-  "end": "2026-12-09",
   "notified_start": true,
   "notified_new": false,
   "notified_end": true
@@ -717,6 +637,22 @@
   "end": "2027-01-22",
   "notified_start": false,
   "notified_new": false,
+  "notified_end": false
+ },
+ "SH-315316": {
+  "id": "SH-315316",
+  "org": "SH",
+  "name": "2026년 3차 행복주택 입주자 모집공고(2026.12.23. 공고)",
+  "region": "서울",
+  "type": "행복주택",
+  "status": "모집중",
+  "posted": "2026-12-23",
+  "close": null,
+  "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315316",
+  "start": null,
+  "end": null,
+  "notified_start": false,
+  "notified_new": true,
   "notified_end": false
  }
 }
