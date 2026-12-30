@@ -175,38 +175,6 @@
   "notified_new": false,
   "notified_end": true
  },
- "YS-6934": {
-  "id": "YS-6934",
-  "org": "청년안심주택",
-  "name": "[민간임대] 청량리역 퀸즈W 청량리역 추가모집공고",
-  "region": "서울",
-  "type": "민간임대 추가모집 (동대문구)",
-  "status": "게시",
-  "posted": "2026-12-10",
-  "close": null,
-  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6934&menuNo=400008",
-  "start": "2026-12-14",
-  "end": "2026-12-15",
-  "notified_start": true,
-  "notified_new": false,
-  "notified_end": true
- },
- "YS-6935": {
-  "id": "YS-6935",
-  "org": "청년안심주택",
-  "name": "[민간임대] 태릉입구역 와이엔타워 추가모집공고",
-  "region": "서울",
-  "type": "민간임대 추가모집 (노원구)",
-  "status": "게시",
-  "posted": "2026-12-10",
-  "close": null,
-  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6935&menuNo=400008",
-  "start": "2026-12-14",
-  "end": "2026-12-15",
-  "notified_start": true,
-  "notified_new": false,
-  "notified_end": true
- },
  "2015122300021201": {
   "id": "2015122300021201",
   "org": "LH",
